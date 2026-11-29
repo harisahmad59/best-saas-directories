@@ -36,6 +36,7 @@ Get discovered by potential users, increase product visibility, build your brand
 - [AlternativeTo](https://alternativeto.net/) - Discover alternatives to software, apps, and online services.
 - [Crozdesk](https://crozdesk.com/) - Business software discovery and comparison platform.
 - [GoodFirms](https://www.goodfirms.co/) - Directory for software companies, IT services, and technology providers.
+- [Startup Buffer](https://startupbuffer.com/) - Startup directory with 33,000+ listings by market, country, and alternatives; free submission.
 
 ---
 
