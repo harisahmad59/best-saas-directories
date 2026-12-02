@@ -47,6 +47,7 @@ Get discovered by potential users, increase product visibility, build your brand
 - [Future Tools](https://www.futuretools.io/) - Discover and explore AI tools and resources.
 - [AI For Developers](https://aifordevelopers.org/) - Curated AI SDKs, APIs, copilots, and developer tools.
 - [Toolkitly](https://www.toolkitly.com/) - Discover AI and technology tools across different categories.
+- [BotsTest](https://botstest.com/) - Discover robotics and embodied AI software, models, hardware, and learning resources, or [submit a resource](https://botstest.com/submit/) for review.
 
 ---
 
