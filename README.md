@@ -59,6 +59,7 @@ Open a pull request and help make this list better.
 Please include:
 
 - Platform name
+- [RadarMakers](https://radarmakers.com/) - Free catalog where indie makers list SaaS products, reviewed by hand and rated by visitors.
 - URL
 - Short description
 - Relevant category
