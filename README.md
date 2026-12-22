@@ -45,6 +45,7 @@ Get discovered by potential users, increase product visibility, build your brand
 - [There's An AI For That](https://theresanaiforthat.com/) - Discover AI tools and applications for different tasks and use cases.
 - [Futurepedia](https://www.futurepedia.io/) - AI tools directory covering a wide range of categories and use cases.
 - [Future Tools](https://www.futuretools.io/) - Discover and explore AI tools and resources.
+- [Tool Index](https://toolindex.net/) - Curated directory of AI tools, SaaS and developer software.
 - [AI For Developers](https://aifordevelopers.org/) - Curated AI SDKs, APIs, copilots, and developer tools.
 - [Toolkitly](https://www.toolkitly.com/) - Discover AI and technology tools across different categories.
 
