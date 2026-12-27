@@ -24,6 +24,7 @@ Get discovered by potential users, increase product visibility, build your brand
 - [Uneed](https://www.uneed.best/) - Submit your SaaS, AI tool, or digital product for product discovery.
 - [BetaList](https://betalist.com/) - Showcase early-stage startups and products to early adopters.
 - [Launching Next](https://www.launchingnext.com/) - Submit and showcase new startups and products.
+- [CodeTrendy](https://codetrendy.com/) - Directory to list and discover new startups, dev tools, and online products.
 - [SideProjectors](https://www.sideprojectors.com/) - Discover and showcase side projects, SaaS products, and indie projects.
 
 ---
