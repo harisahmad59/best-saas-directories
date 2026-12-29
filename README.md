@@ -34,6 +34,7 @@ Get discovered by potential users, increase product visibility, build your brand
 - [Uneed](https://www.uneed.best/) - Product discovery platform for SaaS, AI tools, and digital products.
 - [SaaSHub](https://www.saashub.com/) - SaaS discovery platform featuring software products, alternatives, and comparisons.
 - [AlternativeTo](https://alternativeto.net/) - Discover alternatives to software, apps, and online services.
+- [Altworthy](https://altworthy.com/) - Compare alternatives to Big Tech apps and check who owns each service.
 - [Crozdesk](https://crozdesk.com/) - Business software discovery and comparison platform.
 - [GoodFirms](https://www.goodfirms.co/) - Directory for software companies, IT services, and technology providers.
 
