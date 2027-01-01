@@ -12,6 +12,7 @@ Get discovered by potential users, increase product visibility, build your brand
 - [Product Hunt](https://www.producthunt.com/) - A leading platform for launching and discovering new products.
 - [Uneed](https://www.uneed.best/) - Discover and launch SaaS products, AI tools, and digital products.
 - [SaaSHub](https://www.saashub.com/) - Discover, compare, and find alternatives to SaaS products and software.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [G2](https://www.g2.com/) - Software discovery and review platform for businesses and software buyers.
 - [Capterra](https://www.capterra.com/) - Software directory for discovering, comparing, and reviewing business software.
 
