@@ -14,6 +14,7 @@ Get discovered by potential users, increase product visibility, build your brand
 - [SaaSHub](https://www.saashub.com/) - Discover, compare, and find alternatives to SaaS products and software.
 - [G2](https://www.g2.com/) - Software discovery and review platform for businesses and software buyers.
 - [Capterra](https://www.capterra.com/) - Software directory for discovering, comparing, and reviewing business software.
+- [SponsorRadar](https://www.sponsorradar.io) - Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking.
 
 ---
 
